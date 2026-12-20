@@ -1,9 +1,8 @@
-import random
-import string
+
 
 
 class Urls:
-    BASE_URL = "https://qa-scooter.praktikum-services.ru"
+    BASE_URL = "https://qa-scooter.education-services.ru"
     COURIER_CREATE = f"{BASE_URL}/api/v1/courier"
     COURIER_LOGIN = f"{BASE_URL}/api/v1/courier/login"
     COURIER_DELETE = f"{BASE_URL}/api/v1/courier/"
@@ -24,7 +23,8 @@ class OrderData:
             "comment": "hasta la vista, baby"
         }
 
-
-def generate_random_string(length=10):
-    letters = string.ascii_lowercase
-    return ''.join(random.choice(letters) for _ in range(length))
+class ResponseMessages:
+    COURIER_LOGIN_ALREADY_EXISTS = "Этот логин уже используется. Попробуйте другой."
+    COURIER_NOT_ENOUGH_DATA_CREATE = "Недостаточно данных для создания учетной записи"
+    COURIER_NOT_ENOUGH_DATA_LOGIN = "Недостаточно данных для входа"
+    COURIER_ACCOUNT_NOT_FOUND = "Учетная запись не найдена"
